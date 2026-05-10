@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cat Oracle</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="corner corner-tl"></div>
+  <div class="corner corner-tr"></div>
+  <div class="corner corner-bl"></div>
+  <div class="corner corner-br"></div>
+
+  <div class="masthead">
+    <p class="masthead-eyebrow">Daily Dispatch &mdash; Vol. I</p>
+    <h1 class="masthead-title">The Cat<br><em>Oracle</em></h1>
+    <div class="masthead-rule"><span>Random Feline Gazette</span></div>
+    <div class="masthead-rule"><span>Created By Jayant Kushwaha</span></div>
+  </div>
+
+  <div class="card">
+    <div class="image-frame" id="imageFrame">
+      <div class="skeleton" id="skeleton">
+        <span class="skeleton-paw">🐾</span>
+      </div>
+      <img class="cat-image loading" id="catImage" src="" alt="A random cat" />
+    </div>
+
+    <div class="card-body">
+      <div class="error-msg" id="errorMsg">⚠ Failed to fetch. Please try again.</div>
+
+      <div class="cat-meta">
+        <div>
+          <div class="cat-name" id="catName">—</div>
+          <div class="cat-id" id="catId">ID: —</div>
+        </div>
+        <div class="badge" id="catStatus">Awaiting</div>
+      </div>
+
+      <div class="cat-tags" id="catTags"></div>
+
+      <div class="divider"></div>
+
+      <button class="btn-fetch" id="fetchBtn" onclick="fetchCat()">
+        <span class="spinner"></span>
+        <span class="btn-text">Reveal New Cat</span>
+      </button>
+    </div>
+
+    <div class="counter-strip">
+      <span>Cats Revealed: <strong id="counter">0</strong></span>
+      <span id="timestamp">—</span>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
